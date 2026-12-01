@@ -1,5 +1,7 @@
 # dsh-superagent-lab
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 A public test ground for **dsh-superagent**, an automated agent for small
 GitHub tasks. Requests arrive as issue comments, the agent works on a
 dedicated branch, and the result is proposed for human review as a pull
@@ -18,6 +20,7 @@ can be repeated without side effects.
 | Path | Description |
 | --- | --- |
 | `README.md` | Overview of the lab, its purpose and layout. |
+| `README.zh-CN.md` | Chinese edition of this README. |
 | `docs/note.md` | A short sample note used as the target of documentation experiments. |
 
 ## Getting started
