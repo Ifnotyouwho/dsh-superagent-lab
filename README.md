@@ -3,9 +3,9 @@
 [English](README.md) | [简体中文](README.zh-CN.md)
 
 A public test ground for **dsh-superagent**, an automated agent for small
-GitHub tasks. Requests arrive as issue comments, the agent works on a
-dedicated branch, and the result is proposed for human review as a pull
-request.
+GitHub tasks. Requests arrive as issue comments or Feishu messages, the
+agent works on a dedicated branch, and the result is proposed for human
+review as a pull request.
 
 ## Purpose
 
@@ -37,15 +37,31 @@ with any text editor.
 
 ## How a change is made
 
-1. A request is filed as an issue comment, for example a typo fix or a
-   documentation improvement.
+1. A request is filed as an issue comment or a Feishu message, for
+   example a typo fix or a documentation improvement.
 2. The agent acknowledges the request and works on a branch named
    `agent/<task-name>`, based on the latest `main`.
 3. The change is proposed in a pull request, where a person reviews and
    merges it.
 
+## Contributing
+
+Issues and pull requests are welcome as experiment subjects.
+
+- Open an issue for a typo, a wording problem or a missing section.
+- Keep pull requests small and focused on a single topic, written in the
+  same plain-Markdown style as the files they touch.
+- Make sure the English and Chinese READMEs stay in sync when a section
+  changes.
+
+## License
+
+No license is published yet; until one is added, all rights are reserved
+by the repository owner.
+
 ## Status
 
-This is an early experiment. The repository contains documentation only
-and has no application code, test suite or CI pipeline; reviews therefore
-happen manually on the pull request.
+This is an early experiment. The repository holds documentation only, so
+there is no build step, package manifest or test suite; every change is
+small enough to review by reading its diff. Automated checks are not
+configured, and pull requests are reviewed and merged by a person.
