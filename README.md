@@ -22,6 +22,7 @@ can be repeated without side effects.
 | `README.md` | Overview of the lab, its purpose and layout. |
 | `README.zh-CN.md` | Chinese edition of this README. |
 | `docs/note.md` | A short sample note used as the target of documentation experiments. |
+| `docs/assets/` | Screenshots kept as before/after evidence in pull requests. |
 
 ## Getting started
 

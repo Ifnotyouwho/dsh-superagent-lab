@@ -15,6 +15,7 @@
 | `README.md` | 本仓库的概览，包括用途与结构。 |
 | `README.zh-CN.md` | 本 README 的中文版本。 |
 | `docs/note.md` | 一段简短的示例笔记，用作文档类实验的对象。 |
+| `docs/assets/` | 作为 pull request 前后对比证据的截图。 |
 
 ## 快速开始
 
