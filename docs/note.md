@@ -1,3 +1,3 @@
 # Note
 
-Please recieve the message before Friday.
+Please receive the message before Friday.
